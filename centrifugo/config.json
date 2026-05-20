@@ -1,0 +1,22 @@
+{
+  "client": {
+    "insecure": true,
+    "allowed_origins": [
+      "http://127.0.0.1:8000",
+      "http://localhost:8000"
+    ]
+  },
+  "channel": {
+    "without_namespace": {
+      "allow_subscribe_for_client": true
+    }
+  },
+  "http_api": {
+    "key": "api_key_utic_tickets_123"
+  },
+  "admin": {
+    "enabled": true,
+    "password": "admin123",
+    "secret": "admin_secret_utic_tickets_123"
+  }
+}

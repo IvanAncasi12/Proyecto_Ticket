@@ -1,0 +1,344 @@
+body {
+    background: #f3f6fb;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.encargado-navbar {
+    background: linear-gradient(90deg, #0f172a, #1d4ed8);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22);
+}
+
+.encargado-container {
+    max-width: 1180px;
+}
+
+.panel-card {
+    border: none;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.welcome-card {
+    border: none;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #ffffff, #f8fbff);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-card::before {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: linear-gradient(180deg, #0d6efd, #0dcaf0);
+}
+
+.welcome-title {
+    font-weight: 800;
+    color: #111827;
+}
+
+.section-title {
+    font-weight: 800;
+    color: #111827;
+}
+
+.section-subtitle {
+    color: #6b7280;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+    transition: all 0.25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.12);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.icon-blue {
+    background: rgba(13, 110, 253, 0.12);
+    color: #0d6efd;
+}
+
+.icon-yellow {
+    background: rgba(255, 193, 7, 0.18);
+    color: #8a6400;
+}
+
+.icon-green {
+    background: rgba(25, 135, 84, 0.12);
+    color: #198754;
+}
+
+.notification-list {
+    max-height: 330px;
+    overflow-y: auto;
+}
+
+.notification-item {
+    border: none;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    background: #ffffff;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.notification-new {
+    background: #fff8e1;
+    border-left: 5px solid #ffc107;
+}
+
+.area-badge {
+    font-size: 13px;
+    padding: 8px 12px;
+    border-radius: 999px;
+}
+
+.ticket-table-card {
+    border: none;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.table thead th {
+    font-size: 14px;
+    color: #374151;
+    background: #f8fafc;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.table strong {
+    color: #0d6efd;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+}
+
+.modal-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.modal-title {
+    font-weight: 800;
+}
+
+.btn-rounded {
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .welcome-title {
+        font-size: 24px;
+    }
+
+    .stat-card {
+        margin-bottom: 12px;
+    }
+}
+.notification-item .btn {
+    border-radius: 10px;
+}
+
+.ticket-table-card table th,
+.ticket-table-card table td {
+    white-space: nowrap;
+}
+
+.modal-body p {
+    margin-bottom: 8px;
+}
+
+.modal-body h6 {
+    color: #111827;
+}
+
+.alert-primary {
+    border-radius: 14px;
+}
+.notification-item .btn {
+    border-radius: 10px;
+}
+
+.ticket-table-card table th,
+.ticket-table-card table td {
+    white-space: nowrap;
+}
+
+.modal-body p {
+    margin-bottom: 8px;
+}
+
+.modal-body h6 {
+    color: #111827;
+}
+
+.alert-primary {
+    border-radius: 14px;
+}
+
+.mensaje-estado-actualizado {
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.form-select {
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.btn-rounded {
+    border-radius: 12px;
+}
+.form-actualizar-estado .form-select {
+    min-width: 135px;
+}
+
+.form-actualizar-estado .alert {
+    font-size: 13px;
+    padding: 7px 10px;
+    border-radius: 10px;
+}
+
+.form-actualizar-estado .btn {
+    border-radius: 10px;
+}
+
+.mensaje-estado-actualizado {
+    border-radius: 12px;
+    font-weight: 600;
+}
+.form-archivar-ticket .btn {
+    border-radius: 10px;
+}
+
+.mensaje-ticket-archivado {
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.form-actualizar-estado .form-select {
+    min-width: 135px;
+}
+
+.form-actualizar-estado .alert {
+    font-size: 13px;
+    padding: 7px 10px;
+    border-radius: 10px;
+}
+
+.form-actualizar-estado .btn {
+    border-radius: 10px;
+}
+.toast-container {
+    margin-top: 60px;
+}
+
+.form-actualizar-estado .form-select {
+    min-width: 135px;
+}
+
+.form-actualizar-estado .btn,
+.form-archivar-ticket .btn {
+    border-radius: 10px;
+}
+
+.contenedor-archivar-ticket {
+    margin-top: 4px;
+}
+.toast-container {
+    margin-top: 60px;
+}
+
+.toast-notificacion {
+    min-width: 340px;
+    font-size: 15px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.28);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.stat-notificaciones {
+    border: 2px solid rgba(255, 193, 7, 0.35);
+    background: linear-gradient(135deg, #ffffff, #fff8e1);
+}
+
+.notification-bell {
+    animation: campanaSuave 1.8s infinite;
+}
+
+@keyframes campanaSuave {
+    0% { transform: rotate(0deg); }
+    10% { transform: rotate(8deg); }
+    20% { transform: rotate(-8deg); }
+    30% { transform: rotate(6deg); }
+    40% { transform: rotate(-6deg); }
+    50% { transform: rotate(0deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.notificaciones-panel {
+    border: 2px solid rgba(13, 110, 253, 0.14);
+    background: linear-gradient(135deg, #ffffff, #f8fbff);
+}
+
+.notification-live {
+    border-left: 6px solid #ffc107;
+    animation: entradaNotificacion 0.35s ease;
+}
+
+@keyframes entradaNotificacion {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.filter-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.form-actualizar-estado .form-select {
+    min-width: 135px;
+}
+
+.form-actualizar-estado .btn,
+.form-archivar-ticket .btn {
+    border-radius: 10px;
+}
+
+.contenedor-archivar-ticket {
+    margin-top: 4px;
+}
